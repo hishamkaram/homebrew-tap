@@ -1,26 +1,26 @@
 class DelegationLayer < Formula
   desc "Durable supervised delegation for supported AI CLIs"
   homepage "https://github.com/hishamkaram/delegation-layer"
-  version "0.8.2"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.8.2/delegation-layer_0.8.2_Darwin_arm64.tar.gz"
-      sha256 "707b9397c504823f12eced341d6853190e598ed8c3a7d4cf6ae6523a2b9520fa"
+      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.9.0/delegation-layer_0.9.0_Darwin_arm64.tar.gz"
+      sha256 "c2503565bd0158be10371adce34aae941721b1288ed4098527c252cdfb168219"
     else
-      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.8.2/delegation-layer_0.8.2_Darwin_amd64.tar.gz"
-      sha256 "f96ac5f3574c94a80006562394321a36d5bbae5f5ad1a08642f24b62ab8aeff0"
+      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.9.0/delegation-layer_0.9.0_Darwin_amd64.tar.gz"
+      sha256 "6542156a35e6f7838878cf6eb6c56814446c27ed74c7805a61cda2af63d37321"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.8.2/delegation-layer_0.8.2_Linux_arm64.tar.gz"
-      sha256 "3c0c2a51e0b6512eaa601e94e4a5a68e6eb964bad28727b55e8eaf8822c2932b"
+      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.9.0/delegation-layer_0.9.0_Linux_arm64.tar.gz"
+      sha256 "b1bc3eab7863cca4f88b7a059ae65d1bf4f827222eeeb1d9f9f7505074cc6dd8"
     else
-      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.8.2/delegation-layer_0.8.2_Linux_amd64.tar.gz"
-      sha256 "8ae8d843b9ea07e059faa357171baa41e0d58acc93e1af5559737b1b9c3b0193"
+      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.9.0/delegation-layer_0.9.0_Linux_amd64.tar.gz"
+      sha256 "4f9dd3699a6432d5a021de6bccfd18292a7843cfca2168ffc9993d3dcff20a8e"
     end
   end
 
