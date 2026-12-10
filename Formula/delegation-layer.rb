@@ -1,26 +1,26 @@
 class DelegationLayer < Formula
   desc "Durable supervised delegation for supported AI CLIs"
   homepage "https://github.com/hishamkaram/delegation-layer"
-  version "0.11.1"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.11.1/delegation-layer_0.11.1_Darwin_arm64.tar.gz"
-      sha256 "32ad9ef61d0c531847751229e96a21e236fce21744f7201a8c527dffc35ee7d6"
+      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.12.0/delegation-layer_0.12.0_Darwin_arm64.tar.gz"
+      sha256 "a48ced877d6cf5d6c0a5023ab3766610dfffe6aba40757db9b8d9e585e7207c2"
     else
-      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.11.1/delegation-layer_0.11.1_Darwin_amd64.tar.gz"
-      sha256 "c51ee6c5459749d1d55af4bdc73a9007c5b183bfd9d998711d7f2174a131ecff"
+      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.12.0/delegation-layer_0.12.0_Darwin_amd64.tar.gz"
+      sha256 "1a2854bda126e49b2b198a65120e7beeb1157e437f389cb5ba67ea4e71118a44"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.11.1/delegation-layer_0.11.1_Linux_arm64.tar.gz"
-      sha256 "06773331055aee450f1cada35423ca2bf8b3b738f9d9062f4f56b4c059434581"
+      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.12.0/delegation-layer_0.12.0_Linux_arm64.tar.gz"
+      sha256 "0c65b63d355c7819c04ea1e9f64e2fe2ab5be9607a12fbedd669ba2bf5485744"
     else
-      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.11.1/delegation-layer_0.11.1_Linux_amd64.tar.gz"
-      sha256 "c915019e4eb0991550fb6d7ffc2540b3ee9bb7ffa1c55a61821da22aa6982be2"
+      url "https://github.com/hishamkaram/delegation-layer/releases/download/v0.12.0/delegation-layer_0.12.0_Linux_amd64.tar.gz"
+      sha256 "d5b5338fdfd3660b68025f009c4205500ab3dfa36a9cdd95622a450b63b36a24"
     end
   end
 
